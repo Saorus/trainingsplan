@@ -1,16 +1,16 @@
 {
  "schemaVersion":1,
- "updated":"2026-11-29T13:26",
+ "updated":"2026-12-02T13:23",
  "week":"KW 49",
  "weekType":"normal",
- "weekNote":"Grundlage I · FTP-Test Mi 02.12.",
+ "weekNote":"Grundlage I · FTP 192 W seit 02.12.",
  "days":[
-  {"date":"2026-11-30","dayType":"Trainingstag","kcal":2400,"protein":140,"sessions":[{"sport":"lauf","title":"Lauf locker","durationMin":30,"target":"Z2 136–149 bpm","details":["Laufband ok (Glätte)","5' Pause -> Kraft 2"]},{"sport":"kraft","title":"Kraft 2","workout":"K2","durationMin":50,"details":["Schrägbank KH 3×8–12","Rudern Kabel 3×10–12","Butterfly / Reverse 3×12–15","Seitheben / Hammer 3×12–15","Trizeps Seil 2×10–15","Wadenheben 2×12–15/Seite","Dead Bug 2×10/Seite"]}]},
+  {"date":"2026-11-30","dayType":"Trainingstag","kcal":2400,"protein":140,"sessions":[{"sport":"rad","title":"Rad Z2 (statt K2)","durationMin":91,"details":["Umgestellt statt Lauf + Kraft 2"]}]},
   {"date":"2026-12-01","dayType":"Vortag FTP-Test","kcal":2600,"protein":140,"sessions":[]},
-  {"date":"2026-12-02","dayType":"FTP-Test","kcal":2600,"protein":140,"sessions":[{"sport":"rad","title":"FTP-Test","workout":"Zwift FTP","durationMin":45,"target":"Zwift-FTP vorher auf 180 W prüfen","fuel":"KH-Mahlzeit 2–3 h vorher · Iso 40–50 g · 1 Gel 15' vor Testblock","details":["Zwift „FTP Test (Standard)“","Polar H10 + Edge parallel","20': Start ~180 W (Zwift)","Ab Min 10 steigern, wenn ok","Letzte 3' alles","LTHR = Ø HF letzte 10'","Werte schlecht -> Test am Fr","Ergebnis an Claude"]}]},
-  {"date":"2026-12-03","dayType":"Trainingstag","kcal":2400,"protein":140,"sessions":[{"sport":"lauf","title":"Lauf Grundlage","durationMin":40,"target":"Z2 136–149 bpm","details":["Beine schwer -> 30 Min reichen","Laufband ok"]},{"sport":"pump","title":"Pump","durationMin":20,"optional":true,"details":["Abends, 3 Runden:","Liegestütz, Seitheben,","Curl, Stuhl-Dips"]}]},
-  {"date":"2026-12-04","dayType":"Q-Rad-Tag","kcal":2400,"protein":140,"sessions":[{"sport":"rad","title":"Q2 Schwelle 4×6","workout":"Zwift 08","durationMin":65,"target":"95–100 % der neuen FTP","fuel":"KH-Mahlzeit 2–3 h vorher · Iso ~30 g schwach + 1 Fl. Wasser","details":["Zwift-FTP nach Test aktualisiert?","ERG-Modus, Kadenz 85–95","Keine Sprints","Block > RPE 8 -> Rest in Z2","Beine leer -> Zwift 22 Z2"]}]},
-  {"date":"2026-12-05","dayType":"Langer Trainingstag","kcal":2750,"protein":140,"sessions":[{"sport":"rad","title":"Lange Fahrt Z2","workout":"Zwift 24","durationMin":120,"target":"Z2 56–75 % der neuen FTP","fuel":"Iso ~40 g/h halb dosiert · kein Gel · 750 ml+/h","details":["Mind. 1:45, Ziel 2:00","Frühstück 2–3 h vorher (KH)","Gleichmäßig, keine Spitzen","Kadenz 85–95","Alle 15–20' trinken"]}]},
+  {"date":"2026-12-02","dayType":"FTP-Test","kcal":2600,"protein":140,"sessions":[{"sport":"rad","title":"FTP-Test","workout":"Zwift FTP","durationMin":45,"target":"Ergebnis: FTP 192 W / Zwift 193","details":["20 Min: 202 W (Edge)","LTHR 179 · Maxpuls 197","Neue Werte einstellen"]}]},
+  {"date":"2026-12-03","dayType":"Trainingstag","kcal":2400,"protein":140,"sessions":[{"sport":"lauf","title":"Lauf Grundlage","durationMin":40,"target":"Z2 143–156 bpm","details":["Neue Zone 2 (Max 197)","Beine schwer -> 30 Min reichen","Laufband ok"]},{"sport":"pump","title":"Pump","durationMin":20,"details":["Abends, 3 Runden:","Liegestütz, Seitheben,","Curl, Stuhl-Dips","Ersatz für Kraft diese Woche"]}]},
+  {"date":"2026-12-04","dayType":"Q-Rad-Tag","kcal":2400,"protein":140,"sessions":[{"sport":"rad","title":"Q2 Schwelle 4×6","workout":"Zwift 08","durationMin":65,"target":"182–192 W (Zwift 183–193 W)","fuel":"KH-Mahlzeit 2–3 h vorher · Iso ~30 g schwach + 1 Fl. Wasser","details":["Zwift-FTP auf 193 W?","Erste Q auf neuer FTP: 95 %","ERG-Modus, Kadenz 85–95","Keine Sprints","Block > RPE 8 -> Rest in Z2","Puls Schwelle 170–182"]}]},
+  {"date":"2026-12-05","dayType":"Langer Trainingstag","kcal":2750,"protein":140,"sessions":[{"sport":"rad","title":"Lange Fahrt Z2","workout":"Zwift 24","durationMin":120,"target":"Z2 108–144 W · Puls < 160","fuel":"Iso ~40 g/h halb dosiert · kein Gel · 750 ml+/h","details":["Mind. 1:45, Ziel 2:00","Frühstück 2–3 h vorher (KH)","Zu hart -> Zwift-Intensität 90 %","Gleichmäßig, keine Spitzen","Kadenz 85–95","Alle 15–20' trinken"]}]},
   {"date":"2026-12-06","dayType":"Ruhetag","kcal":2200,"protein":140,"sessions":[]}
  ]
 }
